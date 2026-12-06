@@ -7,6 +7,7 @@ function submitFeedback() {
   const designation = document.getElementById('designation').value;
   const productType = document.getElementById('productType').value;
   const feedback = document.getElementById('feedbackText').value;
+  const experience = document.getElementById('experience').value;
 
   // 2. Show the popup and display the submitted info
   alert('Thank you for your valuable feedback');
@@ -18,9 +19,10 @@ function submitFeedback() {
   document.getElementById('userDesignation').innerHTML = designation;
   document.getElementById('userProductChoice').innerHTML = productType;
   document.getElementById('userFeedback').innerHTML = feedback;
+  document.getElementById('userExperience').innerHTML = experience;
 
   document.getElementById('userInfo').style.display = 'block';
-} // <-- Move the closing brace down here
+}
 
 // 3. Attach listeners when the page loads
 const submitButton = document.getElementById('submitBtn');
